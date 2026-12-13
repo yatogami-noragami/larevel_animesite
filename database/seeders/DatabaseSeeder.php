@@ -55,6 +55,7 @@ class DatabaseSeeder extends Seeder
             CommentSeeder::class,
             UserContactSeeder::class,
             UserRequestSeeder::class,
+            DemoUserSeeder::class,
         ]);
 
         for ($j = 1; $j <= 50; $j++) {
