@@ -9,7 +9,8 @@ use Illuminate\Support\Facades\Auth;
 class DemoReadOnlyMiddleware
 {
     /**
-     * Public read-only demo account: demo@yokouso.cv
+     * Public read-only demo accounts: demo@yokouso.cv (user view)
+     * and demo-admin@yokouso.cv (admin view)
      *
      * The demo user may browse every page its role can see, but any
      * request that would change data is blocked. Login/logout are
@@ -19,7 +20,7 @@ class DemoReadOnlyMiddleware
     {
         $user = Auth::user();
 
-        if (! $user || $user->email !== 'demo@yokouso.cv') {
+        if (! $user || ! in_array($user->email, ['demo@yokouso.cv', 'demo-admin@yokouso.cv'], true)) {
             return $next($request);
         }
 
