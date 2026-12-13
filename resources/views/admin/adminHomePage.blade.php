@@ -78,7 +78,7 @@
                                 <tr>
                                     <td>{{ $user->id }}</td>
                                     <td>{{ $user->name }}</td>
-                                    <td>{{ $user->email }}</td>
+                                    <td>{{ \App\Helpers\DemoMask::email($user->email) }}</td>
                                     <td>{{ $user->role }}</td>
                                     <td>{{ $user->created_at->format('j-F-Y') }}</td>
                                     <td>

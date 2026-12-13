@@ -95,7 +95,7 @@
                                     <span
                                         class=" card-subtitle text-muted d-block mb-3">{{ $contact->created_at->format('j/F/Y') }}
                                     </span>
-                                    <p class="card-text">{{ $contact->description }}</p>
+                                    <p class="card-text">{{ \App\Helpers\DemoMask::text($contact->description) }}</p>
 
                                     @if ($contact->status == 0)
                                         <div class="row ">

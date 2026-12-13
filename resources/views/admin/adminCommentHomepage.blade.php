@@ -82,7 +82,7 @@
                                 <tr>
                                     <td>{{ $comment->id }}</td>
                                     <td>{{ $comment->name }}</td>
-                                    <td>{{ Str::limit($comment->description, 30, '...') }}</td>
+                                    <td>{{ Str::limit(\App\Helpers\DemoMask::text($comment->description), 30, '...') }}</td>
 
                                     <td>{{ $comment->title }}</td>
                                     <td>{{ $comment->episode_number }}</td>

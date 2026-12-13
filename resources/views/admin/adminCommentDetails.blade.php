@@ -31,7 +31,7 @@
                                 class="text-warning">{{ $name->title }}</a></h3>
                     @endif
 
-                    <h3 class=" text-light mt-4">Comment- <span class="fs-5 text-warning">{{ $comment->description }}</span>
+                    <h3 class=" text-light mt-4">Comment- <span class="fs-5 text-warning">{{ \App\Helpers\DemoMask::text($comment->description) }}</span>
                     </h3>
 
                     <h3 class=" text-light mt-4">Commented at- <span
